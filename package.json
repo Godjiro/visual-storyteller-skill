@@ -1,0 +1,34 @@
+{
+  "name": "@pollinations/visual-storyteller-skill",
+  "version": "1.0.0",
+  "description": "Generate a complete illustrated story with Pollinations: text, images, music, and narration",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "visual-storyteller": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "pollinations",
+    "agent-skill",
+    "story",
+    "creative",
+    "image-generation",
+    "audio-generation"
+  ],
+  "author": "pollinations-contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pollinations/visual-storyteller-skill.git"
+  },
+  "dependencies": {
+    "@pollinations/sdk": "^1.0.0",
+    "zod": "^3.22.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
